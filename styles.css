@@ -566,11 +566,11 @@ main,
 }
 
 .dot-warm {
-  background: #1b5e4a;
+  background: #b89762;
 }
 
 .dot-hot {
-  background: #b46914;
+  background: #c45a1a;
 }
 
 .chart-wrap {
@@ -874,11 +874,13 @@ main,
 }
 
 .funnel-bar--warm {
-  background: linear-gradient(90deg, #c2781f, #9a5b10);
+  background: linear-gradient(90deg, #d6be94, #c2a573);
+  color: #1c1b18;
 }
 
 .funnel-bar--hot {
-  background: linear-gradient(90deg, #24755d, #1b5e4a);
+  background: linear-gradient(90deg, #c86d1f, #a84e14);
+  color: #fffdf9;
 }
 
 .funnel-step-meta {
@@ -949,9 +951,9 @@ main,
 }
 
 .compare-row--hot {
-  background: var(--success-bg);
-  border-color: var(--success-border);
-  color: #143d30;
+  background: #fdf2e6;
+  border-color: #e6c29f;
+  color: #8c3d11;
 }
 
 .impact-note {

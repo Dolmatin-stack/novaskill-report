@@ -197,7 +197,7 @@
 
       var warmH = Math.max(4, (item.warm / maxVal) * chartH);
       var warmY = baseY - warmH;
-      var warmFill = item.isPeak ? '#5c5549' : (item.isSelected ? '#1b5e4a' : '#b8ceca');
+      var warmFill = item.isPeak ? '#5c5549' : (item.isSelected ? '#b89762' : '#dfd2bc');
 
       group.appendChild(createSvgEl('rect', {
         x: warmX,
@@ -213,13 +213,13 @@
         'text-anchor': 'middle',
         'font-size': 12,
         'font-weight': item.isSelected || item.isPeak ? '700' : '600',
-        fill: item.isPeak ? '#4f4b43' : (item.isSelected ? '#144738' : '#5e594f')
+        fill: item.isPeak ? '#4f4b43' : (item.isSelected ? '#6b532c' : '#726c61')
       }, item.warm));
 
       if (hasHot) {
         var hotH = Math.max(4, (item.hot / maxVal) * chartH);
         var hotY = baseY - hotH;
-        var hotFill = item.isPeak ? '#b83b2a' : (item.isSelected ? '#b46914' : '#e4d1b1');
+        var hotFill = item.isPeak ? '#b83b2a' : (item.isSelected ? '#c45a1a' : '#e7c2a8');
 
         group.appendChild(createSvgEl('rect', {
           x: hotX,
@@ -235,7 +235,7 @@
           'text-anchor': 'middle',
           'font-size': 12,
           'font-weight': item.isSelected || item.isPeak ? '700' : '600',
-          fill: item.isPeak ? '#b83b2a' : (item.isSelected ? '#9a560d' : '#5e594f')
+          fill: item.isPeak ? '#b83b2a' : (item.isSelected ? '#9e4210' : '#726c61')
         }, item.hot));
       }
 
